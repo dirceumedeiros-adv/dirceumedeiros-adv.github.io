@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dirceu Medeiros · Advogado</title>
-<meta name="description" content="Dirceu Medeiros, advogado. Ferramentas: calculadora trabalhista e gerador de escala 5x2.">
+<meta name="description" content="Dirceu Medeiros, advogado (OAB/CE 20.129). Atendimento a empresas. Calculadora trabalhista e gerador de escala 5x2.">
 <meta name="theme-color" content="#3A1517">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,9 +30,19 @@
   .btn:focus-visible{outline:3px solid var(--line);outline-offset:3px}
   .btn-title{display:block;font-family:Newsreader,Georgia,serif;font-weight:600;font-size:20px;line-height:1.25;color:var(--wine-700)}
   .btn-desc{display:block;margin-top:4px;font-size:15px;color:#4A403B}
-  .btn.soon{background:transparent;border:1.5px dashed var(--line);color:var(--cream);cursor:default}
-  .btn.soon .btn-title{color:var(--cream)}
-  .btn.soon .btn-desc{color:var(--line)}
+  .about{margin:0 0 18px;background:var(--cream);color:var(--ink);border-radius:12px;padding:20px 20px 22px}
+  .about h2{font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--wine-700);margin-bottom:10px}
+  .about p{font-size:15.5px}
+  .about p+p{margin-top:10px}
+  .btn-outline{background:transparent;border:1.5px solid var(--line);color:var(--cream)}
+  .btn-outline:hover{background:rgba(201,185,166,.12)}
+  .btn-outline .btn-title{color:#fff}
+  .btn-outline .btn-desc{color:var(--line)}
+  .btn-wa{display:flex;align-items:center;gap:12px;background:#25D366;color:#0B2E17}
+  .btn-wa:hover{background:#3BE07A}
+  .btn-wa svg{flex:none;width:26px;height:26px;fill:#0B2E17}
+  .btn-wa .btn-title{color:#0B2E17;font-family:"IBM Plex Sans",sans-serif;font-size:17px}
+  .btn-wa .btn-desc{color:#0B2E17}
   footer{margin-top:30px;text-align:center;font-size:13px;color:var(--line)}
 </style>
 </head>
@@ -44,6 +54,11 @@
     <h1>Dirceu Medeiros</h1>
     <hr class="divider">
   </header>
+  <section class="about">
+    <h2>Quem é Dirceu Medeiros</h2>
+    <p>Sou advogado inscrito na OAB/CE sob o nº 20.129 e atuo de forma especializada no atendimento a empresas. Sou especialista em Direito do Consumidor e Responsabilidade Civil.</p>
+    <p>Também sou professor: dou aula desde 2000, já lecionei em cursos de graduação e pós-graduação e, desde 2009, preparo candidatos para o Exame da OAB.</p>
+  </section>
   <nav class="links" aria-label="Páginas">
     <a class="btn" href="calculadora/">
       <span class="btn-title">Calculadora trabalhista</span>
@@ -53,10 +68,14 @@
       <span class="btn-title">Gerador de escala 5x2</span>
       <span class="btn-desc">Monte a escala de trabalho 5x2.</span>
     </a>
-    <div class="btn soon" aria-disabled="true">
-      <span class="btn-title">Sobre e contato</span>
-      <span class="btn-desc">Em breve.</span>
-    </div>
+    <a class="btn btn-outline" href="https://wa.me/5585988950695?text=Ol%C3%A1%2C%20Dirceu!%20Tenho%20interesse%20em%20uma%20calculadora%20trabalhista%20ou%20um%20gerador%20de%20escala%20com%20a%20marca%20do%20meu%20escrit%C3%B3rio." target="_blank" rel="noopener">
+      <span class="btn-title">Quer essas ferramentas com a marca do seu escritório?</span>
+      <span class="btn-desc">Calculadora ou gerador de escala personalizados. Fale comigo.</span>
+    </a>
+    <a class="btn btn-wa" href="https://wa.me/5585988950695" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+      <span><span class="btn-title">Fale comigo no WhatsApp</span><span class="btn-desc">(85) 98895-0695</span></span>
+    </a>
   </nav>
   <footer>© Dirceu Medeiros</footer>
 </main>
